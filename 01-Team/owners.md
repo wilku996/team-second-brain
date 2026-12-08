@@ -1,28 +1,30 @@
 ---
-steward: null
+steward: wilku996
 areas:
   product:
-    owner: null
+    owner: wilku996
     backup: null
   domain:
-    owner: null
+    owner: wilku996
     backup: null
   research:
-    owner: null
+    owner: wilku996
     backup: null
   maintenance:
-    owner: null
+    owner: wilku996
     backup: null
 ---
-# Ownership
+# Odpowiedzialność
 
-Assign a `steward` before adding knowledge or project pages. For each area in use, assign an `owner` and a different `backup`. Use real GitHub logins when mapping these responsibilities to [CODEOWNERS](../.github/CODEOWNERS). A file does not grant repository access.
+Opiekun repozytorium: `wilku996`.
 
-| Area | Typical content |
-| --- | --- |
-| `product` | Projects, decisions and open questions |
-| `domain` | Definitions and metrics |
-| `research` | Customer knowledge and research practices |
-| `maintenance` | Repository instructions and skills |
+| Obszar | Zakres | Właściciel | Zastępca |
+| --- | --- | --- | --- |
+| `product` | Produkt, projekty, decyzje i eksperymenty | `wilku996` | Do ustalenia |
+| `domain` | Definicje i metryki | `wilku996` | Do ustalenia |
+| `research` | Badania użytkowników i ich ustalenia | `wilku996` | Do ustalenia |
+| `maintenance` | Utrzymanie bazy wiedzy, instrukcji i narzędzi repozytorium | `wilku996` | Do ustalenia |
 
-The backup reviews when the owner authored the change or is unavailable. The steward resolves missing assignments. A page can name its own `owner`; the area's backup still applies. Adapt the areas to the actual team. Reviewer is a role on a specific PR, not a permanent repository-wide assignment; a change spanning several areas needs review coverage for those areas.
+Zastępca recenzuje zmianę, gdy właściciel jest jej autorem lub jest niedostępny. Opiekun wyznacza recenzenta, gdy brakuje obsady. Dla zmian obejmujących kilka obszarów recenzja obejmuje każdy z nich. Dokument może wskazywać własnego właściciela, a zastępstwo wynika z przypisanego obszaru.
+
+Aktywacja [CODEOWNERS](../.github/CODEOWNERS) oczekuje na wskazanie zastępców i weryfikację dostępu do zapisu zgodnie z [instrukcją konfiguracji GitHuba](../docs/github-setup.md).

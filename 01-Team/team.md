@@ -1,16 +1,28 @@
 ---
-working_language: en
+working_language: pl
 ---
-# Team profile
+# Profil zespołu DoRoboty.ai
 
-Complete this profile with `team-init`. Update it when the team's scope changes.
+## Produkt i odbiorcy
 
-- **Team and product:** What we build.
-- **Audience:** Who we serve and what they need to do.
-- **Outcomes:** How we recognize useful progress.
-- **Scope:** Responsibilities, dependencies and constraints.
-- **Tools and sources:** Where tasks, data and authoritative documents live.
+Budujemy DoRoboty.ai, produkt łączący kandydatów z pracodawcami. Pomagamy pracodawcom opisywać oferty pracy, a kandydatom przygotowywać zgłoszenia i oceniać dopasowanie do ofert. W produkcie korzystamy z AI przy tworzeniu opisów.
 
-`working_language` sets the language of new team content, for example `en` or `pl`. It does not translate existing sources or change the private brain's language.
+## Cel i ocena postępu
 
-[Context map](context-entry.md) · [Ownership](owners.md)
+Chcemy ułatwić pracodawcom znalezienie odpowiednich kandydatów, a kandydatom znalezienie odpowiedniej pracy. Postęp będziemy oceniać na podstawie wyników procesu rekrutacji.
+
+### Otwarte pytanie
+
+Jakimi metrykami będziemy oceniać wyniki procesu rekrutacji i jakie wartości uznamy za sukces?
+
+## Zakres zespołu i bazy wiedzy
+
+Rozwijamy produkt, prowadzimy badania użytkowników, realizujemy eksperymenty i analizujemy ich wyniki. We wspólnej bazie przechowujemy kontekst produktu, definicje, ustalenia z badań, decyzje i wiedzę z projektów. Nowe treści przygotowujemy po polsku.
+
+## Narzędzia
+
+- GitHub przechowuje repozytorium i służy do przeglądu zmian.
+- Obsidian służy do przeglądania notatek.
+- Codex służy do pracy z agentem.
+
+[Mapa kontekstu](context-entry.md) · [Odpowiedzialność](owners.md)

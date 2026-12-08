@@ -1,13 +1,14 @@
-# Team context map
+# Mapa kontekstu DoRoboty.ai
 
-Start with the [team profile](team.md). Add links to the team's actual recurring questions and authoritative sources as knowledge grows.
+Zacznij od [profilu zespołu](team.md).
 
-| Need | Start here |
+| Czego szukasz | Gdzie zacząć |
 | --- | --- |
-| Goals, scope and responsibilities | [Team profile](team.md) |
-| Definitions, decisions, practices and customer knowledge | [Knowledge index](../02-Knowledge/index.md) |
-| Briefs, hypotheses, experiments and outcomes | [Project index](../03-Projects/index.md) |
-| A document owner or reviewer | [Ownership](owners.md) |
-| Editing and maintenance rules | [Working agreements](../docs/working-agreements.md) and [maintenance](../docs/maintenance.md) |
+| Produkt, odbiorcy, cele i zakres zespołu | [Profil zespołu](team.md) |
+| Metryki i kryteria sukcesu rekrutacji | [Otwarte pytanie w profilu](team.md#otwarte-pytanie) |
+| Definicje, decyzje, praktyki i ustalenia z badań | [Indeks wiedzy](../02-Knowledge/index.md) |
+| Projekty, eksperymenty i ich wyniki | [Indeks projektów](../03-Projects/index.md) |
+| Właściciele obszarów i zasady wyznaczania recenzentów | [Odpowiedzialność](owners.md) |
+| Zasady edycji i utrzymania | [Zasady współpracy](../docs/working-agreements.md) i [utrzymanie](../docs/maintenance.md) |
 
-When reading from a connected private brain, read this map and the selected documents from the same verified default-branch commit.
+Przy odczycie z połączonej prywatnej bazy korzystaj z mapy i dokumentów z tego samego zweryfikowanego commita gałęzi domyślnej.
